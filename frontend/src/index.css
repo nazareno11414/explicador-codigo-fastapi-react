@@ -1,0 +1,36 @@
+:root {
+  --fondo: #0f1117;
+  --panel: #171a23;
+  --panel-borde: #262a36;
+  --barra: #1d212c;
+  --texto: #e6e8ee;
+  --texto-suave: #8b90a0;
+  --acento: #f7df1e; /* amarillo JavaScript */
+  --acento-texto: #1a1a1a;
+  --error: #ff6b6b;
+  --error-fondo: rgba(255, 107, 107, 0.08);
+  --radio: 12px;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+textarea {
+  font: inherit;
+  color: inherit;
+}
